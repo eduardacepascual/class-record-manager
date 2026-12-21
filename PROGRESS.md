@@ -1,13 +1,13 @@
 # Progress
 
 ## Current
-- Stage: 0 (Setup)
+- Stage: 1 (Basics)
 - Next: Lesson 1.1, How a Java program runs
 
 ## Stage 0: Setup
 - [x] JDK 25 installed
-- [ ] IDE installed
-- [ ] Repo created and pushed to GitHub
+- [x] IDE installed
+- [x] Repo created and pushed to GitHub
 
 ## Stage 1: Basics
 - [ ] 1.1 How a Java program runs
