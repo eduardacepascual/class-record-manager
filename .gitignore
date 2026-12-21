@@ -1,0 +1,15 @@
+# Compiled files
+*.class
+out/
+bin/
+
+# Build tools (para sa Maven later)
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
