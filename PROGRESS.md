@@ -3,7 +3,7 @@
 ## Current
 
 - Stage: 1 (Basics)
-- Next: Lesson 1.4, Conditionals
+- Next: Lesson 1.5, Methods
 
 ## Stage 0: Setup
 
@@ -16,7 +16,7 @@
 - [x] 1.1 How a Java program runs
 - [x] 1.2 Variables and data types
 - [x] 1.3 Operators
-- [ ] 1.4 Conditionals
+- [x] 1.4 Conditionals
 - [ ] 1.5 Methods
 - [ ] Stage 1 project exercise
 
