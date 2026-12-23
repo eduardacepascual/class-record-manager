@@ -16,14 +16,42 @@ public class ClassRecordManager {
         System.out.println("Grade 2: " + secondGrade);
         System.out.println("Grade 3: " + thirdGrade);
 
-        System.out.println("Grade 1 point(s) above or below the passing grade: " + (firstGrade - PASSING_GRADE));
-        System.out.println("Grade 2 point(s) above or below the passing grade: " + (secondGrade - PASSING_GRADE));
-        System.out.println("Grade 3 point(s) above or below the passing grade: " + (thirdGrade - PASSING_GRADE));
+        if ((firstGrade < 0 || firstGrade > 100)
+                || (secondGrade < 0 || secondGrade > 100)
+                || (thirdGrade < 0 || thirdGrade > 100)) {
+            System.out.println("Invalid grade entry");
 
-        boolean allGradesPassed = (firstGrade >= PASSING_GRADE) && (secondGrade >= PASSING_GRADE) && (thirdGrade >= PASSING_GRADE);
-        System.out.println("Did all three grades reach the passing grade: " + allGradesPassed);
+        } else {
+            System.out.print("Grade 1: ");
+            if (firstGrade >= PASSING_GRADE) {
+                System.out.println("Passed");
+            } else {
+                System.out.println("Failed");
+            }
 
-        boolean hasFailingGrade = (firstGrade < PASSING_GRADE) || (secondGrade < PASSING_GRADE) || (thirdGrade < PASSING_GRADE);
-        System.out.println("Is there at least one grade below the passing grade: " + hasFailingGrade);
+            System.out.print("Grade 2: ");
+            if (secondGrade >= PASSING_GRADE) {
+                System.out.println("Passed");
+            } else {
+                System.out.println("Failed");
+            }
+
+            System.out.print("Grade 3: ");
+            if (thirdGrade >= PASSING_GRADE) {
+                System.out.println("Passed");
+            } else {
+                System.out.println("Failed");
+            }
+
+            boolean hasFailingGrade = (firstGrade < PASSING_GRADE)
+                    || (secondGrade < PASSING_GRADE)
+                    || (thirdGrade < PASSING_GRADE);
+
+            if (hasFailingGrade) {
+                System.out.println("Has a failing grade");
+            } else {
+                System.out.println("No failing grades");
+            }
+        }
     }
 }
